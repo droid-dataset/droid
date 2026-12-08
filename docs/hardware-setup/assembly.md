@@ -187,22 +187,18 @@ A requirement of the DROID platform is that it can easily be transported from on
 --->
 
 
-## Mounting Hand Camera on Robot 
+## Mounting Hand Camera on Robot
 
-In this section, we will specify how to mount the zed mini camera on the Franka robot arm.It will be easier to perform this part of the assembly with the Franka robot arm in a position that you have easy access to the last link of the robot (often referred to as link8).
+> **⚠️ WARNING: Important hardware and warranty notice for Franka robots**
+>
+> **Do not remove the two factory-glued screws from the robot's wrist to attach the hand camera mount.**
+>
+> Removing these screws can damage the robot and may void its warranty.
+>
+> An alternative mounting solution that does not require removing or modifying these screws must be used.
 
 
-* Secure the camera in the custom mount specified in the shopping list, insert a nut into the hole on the back of the mount. Insert the 10mm screw on the other side, and tighten the screw in until the attachment is tight.
-	
-<img src="../assets/hardware-setup/camera_mount1.jpg" alt="image" width="45%" height="auto">
-
-* Remove the back two screws in the Franka wrist:
-
-<img src="../assets/hardware-setup/camera_mount2.jpg" alt="image" width="45%" height="auto">
-
-* Use 30mm screws to attach the hand camera to the gripper (**Important:** these are different from the default screws that come with the arm).
-
-<img src="../assets/hardware-setup/camera_mount3.jpg" alt="image" width="45%" height="auto">
+Community contributions towards alternative mounting solutions are welcome. Please refer to [Issue #85](https://github.com/droid-dataset/droid/issues/85) for further discussion.
 
 ## Mounting Robotiq Gripper on Robot
 
