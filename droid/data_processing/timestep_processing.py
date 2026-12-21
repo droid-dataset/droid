@@ -23,6 +23,8 @@ class TimestepProcesser:
         assert action_space in ["cartesian_position", "joint_position", "cartesian_velocity", "joint_velocity"]
 
         self.action_space = action_space
+        if gripper_action_space is None:
+            gripper_action_space = "velocity" if "velocity" in action_space else "position"
         self.gripper_key = "gripper_velocity" if "velocity" in gripper_action_space else "gripper_position"
         self.ignore_action = ignore_action
 
